@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/unknownknown998/event-app.git'
+                    url: 'https://github.com/unknownknown998/recipebook.git'
             }
         }
 
